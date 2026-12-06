@@ -35,8 +35,28 @@ real-estate-sql-analysis/
 
 ## Findings
 
-_Add a short summary here for each task: which segments sell fastest and slowest, which months are most active, which settlements stand out, and your recommendation for the agency._
+**1. Listing activity time**
+- In Saint Petersburg, more expensive apartments stay on the market longer: listings active for 6+ months averaged ~4% more per m² than those removed within a month.
+- In the Leningrad Oblast, the opposite holds: apartments removed within a month averaged ~8% more per m² than those listed for 6+ months.
+- Rooms, balconies and floor barely differ between segments (typically 2 rooms, 1 balcony), so price and area are the main factors.
+
+**2. Seasonality**
+- New listings peak from February to April (~1,650 per month).
+- Removals stay steady at ~1,200 per month, except in May and June (~750).
+- From February to June, removals were only 65–80% of new listings; in the second half of the year the ratio is close to 1:1.
+- Price per m² (~108k ₽) and average area (~60 m²) show no meaningful seasonal change.
+- *Note: the analysis combines all years; partial years at the start or end of the data may affect the monthly ratios.*
+
+**3. Leningrad Oblast settlements**
+- Most listings: Murino (568), Kudrovo (463), Shushary (404).
+- Highest share of removed listings: Murino, Kudrovo and Shushary (~93%), followed by Pargolovo (92.6%).
+- Highest price per m²: Pushkin (~105k ₽) and Sestroretsk (~103k ₽), which also have the largest apartments.
+- Fastest sales: Kolpino (147 days on average); slowest: Sestroretsk (215 days).
+
+## Recommendation
+- Focus on Saint Petersburg: demand is high all year and prices are higher than in the region.
+- Plan the main sales push for the second half of the year, and use the first half to build listings and the agency's presence.
+- In the region, start with Murino, Kudrovo and Shushary, which have high volume and a high share of closed listings.
 
 ## Dashboard
-
-_Add the link to your DataLens dashboard here once it is ready._
+[DataLens dashboard](https://datalens.yandex/tcd7o8705v8yf)
